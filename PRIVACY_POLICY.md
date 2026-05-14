@@ -1,8 +1,8 @@
-# WeRead2Obsidian 插件隐私政策
+# WeRead2Note 插件隐私政策
 
 **最后更新日期：2025年8月27日**
 
-感谢您使用 WeRead2Obsidian 浏览器插件（以下简称“本插件”）。我们非常重视您的个人隐私。本隐私政策旨在向您说明本插件如何处理您的数据。
+感谢您使用 WeRead2Note 浏览器插件（以下简称“本插件”）。我们非常重视您的个人隐私。本隐私政策旨在向您说明本插件如何处理您的数据。
 
 ### 1. 核心原则
 
@@ -35,5 +35,5 @@
 
 如果您对本隐私政策有任何疑问，欢迎通过以下方式联系我们：
 
-* **Github Issues**: https://github.com/Yant2023/WeRead2Obsidian/issues
+* **Github Issues**: https://github.com/Yant2023/WeRead2Note/issues
 * **邮箱**: [363980371@qq.com]
